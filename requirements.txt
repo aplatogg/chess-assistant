@@ -1,2 +1,2 @@
 chess>=1.11.2,<2
-playwright>=1.65.2,<2
+playwright>=1.65.3,<2
